@@ -47,7 +47,11 @@ If `pio` doesn't work, try this command instead (Linux):
 
 ```
 ~/.platformio/penv/bin/pio run -e esp32s3-custom -t upload
+
 ```
+## 💻 Built on
+
+Built and flashed on **CachyOS Linux** with PlatformIO.
 
 ## ⚠️ Disclaimer
 
