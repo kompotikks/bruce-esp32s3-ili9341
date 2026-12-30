@@ -43,10 +43,11 @@ cd bruce-esp32s3-ili9341
 pio run -e esp32s3-custom -t upload
 ```
 
-If `pio` doesn't work, try this command instead (Linux)
+If `pio` doesn't work, try this command instead (Linux):
 
-
+```
 ~/.platformio/penv/bin/pio run -e esp32s3-custom -t upload
+```
 
 ## ⚠️ Disclaimer
 
