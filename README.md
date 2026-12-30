@@ -2,28 +2,23 @@
 
 A custom build of [Bruce firmware](https://github.com/BruceDevices/firmware) for a homemade ESP32-S3 device with a 2.4" screen and joystick control.
 
+## 📸 Screenshots
+
+| Boot screen | WiFi |
+|---|---|
+| <img src="boot.jpg" width="350"> | <img src="wifi.jpg" width="350"> |
+| **NRF24** | **IR** |
+| <img src="nrf24.jpg" width="350"> | <img src="ir.jpg" width="350"> |
+
 ## 🧰 Hardware
 
 - ESP32-S3 N16R8
 - 2.4" ILI9341 display (240×320)
-- CC1101 radio module
-- NRF24 module
+- CC1101 and NRF24 radio modules
 - KY-023 joystick
 - microSD card
 - IR receiver and transmitter
-- 
-## ✨ Features
 
-- 📡 Sub-GHz radio (CC1101)
-- 📶 2.4 GHz tools (NRF24)
-- 🔴 IR receiver and transmitter
-- 💾 microSD card support
-- 🕹️ Joystick navigation
-
-## 🔋 Power notes
-
-- CC1101 and NRF24 run on **3.3 V only**. Do not connect them to 5 V.
-- If NRF24 is unstable, add a 10–100 µF capacitor between VCC and GND.
 ## 🔌 Pinout
 
 | Module | Pins |
@@ -34,6 +29,11 @@ A custom build of [Bruce firmware](https://github.com/BruceDevices/firmware) for
 | NRF24 | SCK 18, MISO 16, MOSI 17, CSN 39, CE 38 |
 | KY-023 joystick | VRX 4, VRY 5, SW 40 |
 | IR | TX 2, RX 21 |
+
+## 🔋 Power notes
+
+- CC1101 and NRF24 run on **3.3 V only**.
+- If NRF24 is unstable, add a 10–100 µF capacitor between VCC and GND.
 
 ## ⚡ Flashing
 
@@ -55,4 +55,4 @@ Use only on your own devices or with the owner's permission.
 
 ## ❤️ Credits
 
-Based on [Bruce](https://github.com/BruceDevices/firmware). All credit for the firmware goes to its authors. See [LICENSE](LICENSE).
+Based on [Bruce](https://github.com/BruceDevices/firmware). All credit goes to its authors. See [LICENSE](LICENSE).
